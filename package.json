@@ -34,7 +34,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "PLACEHOLDER_GITHUB_URL"
+    "url": "git+https://github.com/Ali12xi/launchguard.git"
   },
   "engines": {
     "node": ">=18.0.0"
@@ -48,5 +48,9 @@
     "@types/node": "^20.14.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.5.2"
+  },
+  "homepage": "https://github.com/Ali12xi/launchguard#readme",
+  "bugs": {
+    "url": "https://github.com/Ali12xi/launchguard/issues"
   }
 }
