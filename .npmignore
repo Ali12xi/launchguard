@@ -1,0 +1,13 @@
+src/
+demo-app/
+test-project/
+node_modules/
+.git/
+*.ts
+!*.d.ts
+tsconfig.json
+.npmignore
+*.tgz
+.DS_Store
+Thumbs.db
+screenshots/

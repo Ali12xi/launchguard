@@ -1,0 +1,52 @@
+{
+  "name": "launchguard",
+  "version": "1.0.0",
+  "description": "Launch readiness scanner for AI-built apps. Detect critical security and architecture risks before going live.",
+  "type": "module",
+  "main": "./dist/cli.js",
+  "bin": {
+    "launchguard": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "security",
+    "scanner",
+    "cli",
+    "nextjs",
+    "saas",
+    "launch-readiness",
+    "security-audit",
+    "cursor",
+    "bolt",
+    "lovable"
+  ],
+  "author": "Ali",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "PLACEHOLDER_GITHUB_URL"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "fast-glob": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.2"
+  }
+}
